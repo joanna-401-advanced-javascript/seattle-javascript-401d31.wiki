@@ -17,7 +17,15 @@
    * 3xx - redirection: requires client to take additional action
    * 4xx - client error: e.g. 404 Not Found
    * 5xx - server error: e.g. 500 Internal Server Error
+   * Helpful visual guide: https://http.cat/
 * Web Frameworks and Libraries
    * ExpressJS
    * Ruby on Rails
    * jQuery Ajax
+
+## REST API
+* API = Application Program Interface (messenger)
+   * Some APIs require authentication - e.g. 0AUTH
+* REST = Representational State Transfer (formats messages with HTTP)
+   * This is an architectural style for designing networked applications, which requires a stateless, client-server protocol (commonly HTTP, because of its delivery methods)
+   * Can be used by any programming language
