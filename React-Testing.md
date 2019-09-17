@@ -1,4 +1,4 @@
-## Enzyme
+## Testing with Enzyme
 ### Shallow Rendering API
 * Tests components as a unit
 * Makes sure not to test child components
